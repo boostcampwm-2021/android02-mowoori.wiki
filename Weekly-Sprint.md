@@ -1,2 +1,3 @@
 - [2주차 스프린트 회의](https://yjooooo.notion.site/2021-11-01-1946582167454dcfb790c44491fa1146)
 - [3주차 스프린트 회의](https://yjooooo.notion.site/2021-11-08-01031f550cc14a229e7979398d80d721)
+- [4주차 스프린트 회의](https://www.notion.so/yjooooo/2021-11-15-0a8ccf2d840e468da4982d3f090494e4)
