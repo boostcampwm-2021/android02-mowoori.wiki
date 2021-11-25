@@ -11,4 +11,4 @@
 [AriAri Diary](https://github.com/boostcampwm-2021/android02-MoWoori/wiki/AriAri-Diary)
 
 ## 📭 AriAri Backlog
-[AriAri Backlog] (https://docs.google.com/spreadsheets/d/12GgAvvU_BmO7VFLKGjKBmL5UapToAe868DM-SxD9SJk/edit?pli=1#gid=0)
+[AriAri Backlog](https://docs.google.com/spreadsheets/d/12GgAvvU_BmO7VFLKGjKBmL5UapToAe868DM-SxD9SJk/edit?pli=1#gid=0)
